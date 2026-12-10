@@ -58,6 +58,15 @@
             <label for="f-email"><span>Email</span><input id="f-email" name="email" type="email" required autocomplete="email"></label>
             <label for="f-phone"><span>Phone <em>(optional)</em></span><input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
           </div>
+          <label for="f-type"><span>Type of job</span><select id="f-type" name="job_type" required>
+            <option value="">Choose one</option>
+            <option>Hull, propeller or rudder check</option>
+            <option>Wharf, mooring or chain inspection</option>
+            <option>Dam, intake or outflow inspection</option>
+            <option>Lost item or debris search</option>
+            <option>Underwater filming</option>
+            <option>Something else</option>
+          </select></label>
           <label for="f-what"><span>What needs looking at</span><textarea id="f-what" name="what" rows="3" required placeholder="For example, the propeller and rudder on our 37 m boat"></textarea></label>
           <div class="row">
             <label for="f-where"><span>Where</span><input id="f-where" name="location" required placeholder="Wharf, harbour or site"></label>

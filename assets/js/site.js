@@ -39,7 +39,7 @@
   if(form){var status=document.getElementById('f-status'),btn=document.getElementById('f-send');
     form.addEventListener('submit',function(ev){
       ev.preventDefault();
-      if(!form.checkValidity()){status.className='form-status err';status.textContent='Add your name, email, what needs looking at and where it is.';var bad=form.querySelector(':invalid');if(bad)bad.focus();return}
+      if(!form.checkValidity()){status.className='form-status err';status.textContent='Add your name, email, the type of job, what needs looking at and where it is.';var bad=form.querySelector(':invalid');if(bad)bad.focus();return}
       btn.disabled=true;btn.textContent='Sending…';status.className='form-status';status.textContent='';
       fetch('https://formsubmit.co/ajax/aroy@cleancurrent.ca',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})
         .then(function(r){return r.json().then(function(d){if(!r.ok||String(d.success)==='false')throw new Error(d.message||'failed')})})
